@@ -41,7 +41,7 @@
   },
   "homepage": "https://github.com/lichenzhao060507/opencode-tavily-proxy-quota#readme",
   "dependencies": {
-    "@opencode/plugin": "^2.2.5",
+    "@opencode/plugin": "^2.5.1",
     "@opentui/core": "^0.8.1",
     "@opentui/solid": "^0.8.1",
     "solid-js": "1.9.18"
